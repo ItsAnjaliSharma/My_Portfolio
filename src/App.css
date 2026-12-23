@@ -3,13 +3,25 @@
 @tailwind utilities;
 
 :root {
-  font-family: "Inter", sans-serif;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
   color-scheme: dark;
   scroll-behavior: smooth;
 }
 
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: "Space Grotesk", "Inter", sans-serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", monospace;
+}
+
 body {
-  @apply bg-neutral-950 text-neutral-300 antialiased selection:bg-cyan-300 selection:text-cyan-900;
+  @apply bg-[#06060b] text-neutral-300 antialiased selection:bg-cyan-300 selection:text-cyan-950;
 }
 
 /* Custom Scrollbar */
@@ -18,21 +30,127 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  @apply bg-neutral-900;
+  background: #09090f;
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-neutral-800 rounded-full hover:bg-neutral-700 transition-colors;
+  @apply bg-neutral-800 rounded-full hover:bg-cyan-500/50 transition-colors;
 }
 
-/* Smooth reveal utilities */
-.reveal-on-scroll {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: all 0.6s ease-out;
+/* Subtle dot grid backdrop */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
 }
 
-.reveal-on-scroll.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
+/* Glass card utility */
+.glass-card {
+  @apply bg-white/[0.03] backdrop-blur-md border border-white/[0.08] transition-all duration-300;
+}
+
+.glass-card:hover {
+  @apply bg-white/[0.055] border-cyan-400/30 shadow-[0_0_30px_rgba(34,211,238,0.08)];
+}
+
+/* Animated gradient ring for hero avatar */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 10s linear infinite;
+}
+
+/* Ambient orb float */
+@keyframes float-orb {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(20px, -24px) scale(1.06);
+  }
+}
+
+.animate-orb {
+  animation: float-orb 14s ease-in-out infinite;
+}
+
+.animate-orb-delayed {
+  animation: float-orb 18s ease-in-out infinite reverse;
+}
+
+/* Smooth gradient shimmer for text */
+@keyframes gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient-text {
+  background-size: 200% 200%;
+  animation: gradient-shift 6s ease infinite;
+}
+
+/* Infinite skill ticker marquee */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+
+/* Subtle glass shimmer sweep on hover */
+.glass-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.05) 45%,
+    transparent 70%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.75s ease;
+  pointer-events: none;
+}
+
+.glass-card:hover::before {
+  transform: translateX(120%);
+}
+
+/* Animated twinkling ambient dots */
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 0.75;
+    transform: scale(1.25);
+  }
+}
+
+.animate-twinkle {
+  animation: twinkle 4s ease-in-out infinite;
+}
+
