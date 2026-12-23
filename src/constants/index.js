@@ -182,7 +182,6 @@ export const CONTACT = {
   email: "anjalisharma243001@gmail.com",
   github: "https://github.com/ItsAnjaliSharma",
   linkedin: "https://www.linkedin.com/in/anjali-sharma-746587259",
-  twitter: "https://x.com/anjali70637",
-  instagram: "https://www.instagram.com/anji.sharma.24",
+  instagram: "https://www.instagram.com/_im.anji/",
   facebook: "https://www.facebook.com/profile.php?id=100027666734646",
 };
