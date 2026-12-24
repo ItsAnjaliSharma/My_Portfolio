@@ -1,10 +1,8 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FaGithub, FaLinkedin, FaArrowRight, FaCode } from "react-icons/fa";
-import { RiReactjsLine } from "react-icons/ri";
-import { SiPython, SiOpenai } from "react-icons/si";
+import { FaGithub, FaLinkedin, FaArrowRight } from "react-icons/fa";
 import { HERO_CONTENT, HERO_ROLES, CONTACT } from "../constants";
-import animatedAvatar from "../assets/animated_avatar.jpg";
+import AnimatedCharacter from "./AnimatedCharacter";
 
 const fadeUp = (delay = 0) => ({
   hidden: { y: 24, opacity: 0 },
@@ -141,73 +139,8 @@ const Hero = () => {
           </motion.div>
         </div>
 
-        {/* Right Animated Avatar Showcase */}
-        <motion.div
-          initial={{ scale: 0.85, opacity: 0 }}
-          animate={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-          className="relative w-full lg:w-2/5 flex justify-center px-2 sm:px-0"
-        >
-          <div className="relative flex items-center justify-center">
-            {/* Soft Neon Backdrop Glow */}
-            <div className="absolute -inset-4 sm:-inset-6 rounded-full bg-gradient-to-tr from-cyan-500/30 via-purple-500/25 to-pink-500/25 blur-3xl animate-pulse" />
-
-            {/* Subtle Dashed Orbit Ring */}
-            <div className="animate-spin-slow absolute -inset-3 sm:-inset-7 rounded-full border border-dashed border-cyan-400/25 pointer-events-none" />
-
-            {/* Floating Avatar Card */}
-            <motion.div
-              animate={{ y: [0, -10, 0] }}
-              transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-              className="relative p-[3px] rounded-[2rem] bg-gradient-to-tr from-cyan-400 via-purple-500 to-pink-500 shadow-2xl shadow-purple-500/20"
-            >
-              <div className="relative overflow-hidden rounded-[1.85rem] bg-[#0b0b14]">
-                <img
-                  src={animatedAvatar}
-                  alt="Anjali Sharma animated developer avatar"
-                  className="w-56 h-56 sm:w-80 sm:h-80 lg:w-[340px] lg:h-[340px] object-cover transition-transform duration-700 hover:scale-105"
-                />
-                {/* Bottom Gradient Overlay Badge */}
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-3 sm:p-4 flex items-center justify-center">
-                  <span className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-white/15 bg-black/50 backdrop-blur-md px-3 sm:px-3.5 py-1 text-[11px] sm:text-xs font-medium text-neutral-200">
-                    <FaCode className="text-cyan-400 shrink-0" />
-                    Building scalable Web &amp; AI apps
-                  </span>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Floating Tech Pill: React */}
-            <motion.div
-              animate={{ y: [-6, 6, -6] }}
-              transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute -left-2 sm:-left-8 top-6 sm:top-8 flex items-center gap-1.5 sm:gap-2 rounded-xl border border-cyan-400/30 bg-[#0d111d]/90 backdrop-blur-md px-2.5 py-1.5 sm:px-3 sm:py-2 shadow-lg"
-            >
-              <RiReactjsLine className="text-base sm:text-xl text-cyan-400" />
-              <span className="text-[11px] sm:text-xs font-semibold text-white">React / Next</span>
-            </motion.div>
-
-            {/* Floating Tech Pill: AI */}
-            <motion.div
-              animate={{ y: [6, -6, 6] }}
-              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.4 }}
-              className="absolute -right-2 sm:-right-8 top-12 sm:top-16 flex items-center gap-1.5 sm:gap-2 rounded-xl border border-purple-400/30 bg-[#120d1d]/90 backdrop-blur-md px-2.5 py-1.5 sm:px-3 sm:py-2 shadow-lg"
-            >
-              <SiOpenai className="text-base sm:text-lg text-purple-300" />
-              <span className="text-[11px] sm:text-xs font-semibold text-white">AI &amp; LangChain</span>
-            </motion.div>
-
-            {/* Floating Tech Pill: Python */}
-            <motion.div
-              animate={{ y: [-5, 7, -5] }}
-              transition={{ duration: 3.8, repeat: Infinity, ease: "easeInOut", delay: 0.8 }}
-              className="absolute -right-1 sm:-right-6 bottom-6 sm:bottom-8 flex items-center gap-1.5 sm:gap-2 rounded-xl border border-yellow-400/30 bg-[#14130d]/90 backdrop-blur-md px-2.5 py-1.5 sm:px-3 sm:py-2 shadow-lg"
-            >
-              <SiPython className="text-base sm:text-lg text-yellow-400" />
-              <span className="text-[11px] sm:text-xs font-semibold text-white">Full-Stack</span>
-            </motion.div>
-          </div>
-        </motion.div>
+        {/* Right Interactive Character Showcase */}
+        <AnimatedCharacter />
       </div>
     </section>
   );
