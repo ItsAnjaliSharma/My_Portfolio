@@ -39,13 +39,13 @@ const TECH_STACK = [
 
 const Technologies = () => {
   return (
-    <section id="technologies" className="scroll-mt-28">
+    <section id="technologies" className="scroll-mt-24 sm:scroll-mt-28">
       <motion.div
         whileInView={{ opacity: 1, y: 0 }}
         initial={{ opacity: 0, y: 24 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="text-center mb-14"
+        className="text-center mb-10 sm:mb-14"
       >
         <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-400">
           Core Toolkit
@@ -58,7 +58,7 @@ const Technologies = () => {
         </h2>
       </motion.div>
 
-      <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4">
+      <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 sm:gap-4">
         {TECH_STACK.map(({ name, icon: Icon, color, duration }, index) => (
           <motion.div
             key={name}
@@ -75,9 +75,9 @@ const Technologies = () => {
                 ease: "easeInOut",
                 delay: (index % 4) * 0.25,
               }}
-              className="glass-card rounded-2xl p-4 flex flex-col items-center justify-center gap-2.5 h-full group"
+              className="glass-card rounded-2xl p-3.5 sm:p-4 flex flex-col items-center justify-center gap-2 sm:gap-2.5 h-full group"
             >
-              <Icon className={`text-4xl ${color} group-hover:scale-110 transition-transform duration-300`} />
+              <Icon className={`text-3xl sm:text-4xl ${color} group-hover:scale-110 transition-transform duration-300`} />
               <span className="text-xs font-medium text-neutral-400 group-hover:text-white transition-colors">
                 {name}
               </span>

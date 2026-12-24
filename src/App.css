@@ -20,6 +20,12 @@ h4,
   font-family: "JetBrains Mono", monospace;
 }
 
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 body {
   @apply bg-[#06060b] text-neutral-300 antialiased selection:bg-cyan-300 selection:text-cyan-950;
 }

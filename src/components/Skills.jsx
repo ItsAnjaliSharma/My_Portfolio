@@ -24,13 +24,13 @@ const Skills = () => {
         );
 
   return (
-    <section id="skills" className="scroll-mt-28">
+    <section id="skills" className="scroll-mt-24 sm:scroll-mt-28 overflow-hidden">
       <motion.div
         whileInView={{ opacity: 1, y: 0 }}
         initial={{ opacity: 0, y: 24 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="text-center mb-12"
+        className="text-center mb-10 sm:mb-12"
       >
         <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-400">
           GitHub &amp; LinkedIn Spotlight
@@ -47,7 +47,7 @@ const Skills = () => {
       </motion.div>
 
       {/* Featured GitHub & LinkedIn Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mb-10 sm:mb-12">
         {/* GitHub Highlight Card */}
         <motion.a
           href={PROFILE_HIGHLIGHTS.github.url}
@@ -57,10 +57,10 @@ const Skills = () => {
           initial={{ opacity: 0, x: -24 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="glass-card rounded-2xl p-6 group flex flex-col justify-between gap-4 border-white/10 hover:border-purple-400/40"
+          className="glass-card rounded-2xl p-4 sm:p-6 group flex flex-col justify-between gap-4 border-white/10 hover:border-purple-400/40"
         >
           <div>
-            <div className="flex items-center justify-between mb-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-3">
                 <div className="h-11 w-11 rounded-xl bg-white/[0.08] flex items-center justify-center text-2xl text-white">
                   <FaGithub />
@@ -104,10 +104,10 @@ const Skills = () => {
           initial={{ opacity: 0, x: 24 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="glass-card rounded-2xl p-6 group flex flex-col justify-between gap-4 border-white/10 hover:border-sky-400/40"
+          className="glass-card rounded-2xl p-4 sm:p-6 group flex flex-col justify-between gap-4 border-white/10 hover:border-sky-400/40"
         >
           <div>
-            <div className="flex items-center justify-between mb-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-3">
                 <div className="h-11 w-11 rounded-xl bg-[#0A66C2]/20 flex items-center justify-center text-2xl text-sky-400">
                   <FaLinkedin />
@@ -165,7 +165,7 @@ const Skills = () => {
       </div>
 
       {/* Detailed Skill Category Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
         {filteredSkills.map((skillGroup, index) => (
           <motion.div
             key={skillGroup.category}
@@ -174,7 +174,7 @@ const Skills = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: index * 0.05 }}
-            className="glass-card rounded-2xl p-6 flex flex-col gap-4"
+            className="glass-card rounded-2xl p-4 sm:p-6 flex flex-col gap-4"
           >
             <div className="flex items-start justify-between gap-2">
               <h3 className="font-display text-lg font-bold text-white">

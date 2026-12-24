@@ -62,7 +62,7 @@ const ScrollEffects = () => {
             exit={{ opacity: 0, scale: 0.8, y: 12 }}
             whileHover={{ scale: 1.08 }}
             whileTap={{ scale: 0.94 }}
-            className="fixed bottom-6 right-6 z-50 h-11 w-11 rounded-full border border-cyan-400/30 bg-[#0b0b14]/85 backdrop-blur-md text-cyan-300 shadow-lg shadow-cyan-500/15 hover:bg-cyan-400/15 hover:border-cyan-400/60 flex items-center justify-center transition-colors"
+            className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 h-10 w-10 sm:h-11 sm:w-11 rounded-full border border-cyan-400/30 bg-[#0b0b14]/85 backdrop-blur-md text-cyan-300 shadow-lg shadow-cyan-500/15 hover:bg-cyan-400/15 hover:border-cyan-400/60 flex items-center justify-center transition-colors"
           >
             <FaArrowUp className="text-sm" />
           </motion.button>

@@ -4,13 +4,13 @@ import { FaBriefcase } from "react-icons/fa";
 
 const Experience = () => {
   return (
-    <section id="experience" className="scroll-mt-28">
+    <section id="experience" className="scroll-mt-24 sm:scroll-mt-28 overflow-hidden">
       <motion.div
         whileInView={{ opacity: 1, y: 0 }}
         initial={{ opacity: 0, y: 24 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="text-center mb-14"
+        className="text-center mb-10 sm:mb-14"
       >
         <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-400">
           Career Journey
@@ -25,9 +25,9 @@ const Experience = () => {
 
       <div className="relative max-w-3xl mx-auto">
         {/* Vertical Timeline Line */}
-        <div className="absolute left-4 sm:left-6 top-2 bottom-2 w-px bg-gradient-to-b from-cyan-400/60 via-purple-500/40 to-transparent" />
+        <div className="absolute left-3 sm:left-6 top-2 bottom-2 w-px bg-gradient-to-b from-cyan-400/60 via-purple-500/40 to-transparent" />
 
-        <div className="space-y-8">
+        <div className="space-y-6 sm:space-y-8">
           {EXPERIENCES.map((experience, index) => (
             <motion.div
               key={experience.company}
@@ -35,12 +35,12 @@ const Experience = () => {
               initial={{ opacity: 0, x: 24 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="relative pl-12 sm:pl-16"
+              className="relative pl-9 sm:pl-16"
             >
               {/* Glowing Node */}
-              <div className="absolute left-[9px] sm:left-[17px] top-6 h-4 w-4 rounded-full bg-[#06060b] border-2 border-cyan-400 shadow-[0_0_12px_rgba(34,211,238,0.65)]" />
+              <div className="absolute left-[5px] sm:left-[17px] top-6 h-4 w-4 rounded-full bg-[#06060b] border-2 border-cyan-400 shadow-[0_0_12px_rgba(34,211,238,0.65)]" />
 
-              <div className="glass-card rounded-2xl p-6">
+              <div className="glass-card rounded-2xl p-4 sm:p-6">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                   <div>
                     <h3 className="font-display text-lg sm:text-xl font-bold text-white">

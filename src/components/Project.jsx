@@ -4,13 +4,13 @@ import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const Project = () => {
   return (
-    <section id="projects" className="scroll-mt-28">
+    <section id="projects" className="scroll-mt-24 sm:scroll-mt-28">
       <motion.div
         whileInView={{ opacity: 1, y: 0 }}
         initial={{ opacity: 0, y: 24 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="text-center mb-14"
+        className="text-center mb-10 sm:mb-14"
       >
         <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-400">
           Selected Builds
@@ -23,7 +23,7 @@ const Project = () => {
         </h2>
       </motion.div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
         {PROJECTS.map((project, index) => (
           <motion.article
             key={project.title}
@@ -34,7 +34,7 @@ const Project = () => {
             className="glass-card rounded-2xl overflow-hidden group flex flex-col"
           >
             {/* Thumbnail */}
-            <div className="relative h-52 overflow-hidden bg-neutral-900">
+            <div className="relative h-44 sm:h-52 overflow-hidden bg-neutral-900">
               <img
                 src={project.image}
                 alt={project.title}
@@ -48,7 +48,7 @@ const Project = () => {
             </div>
 
             {/* Body */}
-            <div className="p-6 flex flex-col flex-1 justify-between gap-4">
+            <div className="p-4 sm:p-6 flex flex-col flex-1 justify-between gap-4">
               <div>
                 <div className="flex items-center justify-between gap-2 mb-2">
                   <h3 className="font-display text-xl font-bold text-white group-hover:text-cyan-300 transition-colors">

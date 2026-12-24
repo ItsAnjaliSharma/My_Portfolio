@@ -74,14 +74,14 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="scroll-mt-28 pb-12">
+    <section id="contact" className="scroll-mt-24 sm:scroll-mt-28 pb-10 sm:pb-12">
       {/* Header */}
       <motion.div
         whileInView={{ opacity: 1, y: 0 }}
         initial={{ opacity: 0, y: 24 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="text-center mb-14"
+        className="text-center mb-10 sm:mb-14"
       >
         <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-400">
           Let&apos;s Connect
@@ -98,11 +98,11 @@ const Contact = () => {
       </motion.div>
 
       {/* Main Connect Grid */}
-      <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-cyan-500/[0.06] via-[#090912]/90 to-purple-600/[0.08] p-6 sm:p-10">
+      <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-cyan-500/[0.06] via-[#090912]/90 to-purple-600/[0.08] p-4 sm:p-8 lg:p-10">
         <div className="absolute -top-24 left-1/4 h-56 w-56 rounded-full bg-cyan-500/15 blur-[100px] pointer-events-none" />
         <div className="absolute -bottom-24 right-1/4 h-56 w-56 rounded-full bg-purple-500/15 blur-[100px] pointer-events-none" />
 
-        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10">
           {/* Left Column: Direct Details & Social Cards */}
           <motion.div
             whileInView={{ opacity: 1, x: 0 }}
@@ -212,7 +212,7 @@ const Contact = () => {
             initial={{ opacity: 0, x: 24 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="lg:col-span-7 rounded-2xl border border-white/[0.08] bg-black/30 backdrop-blur-md p-6 sm:p-7 flex flex-col gap-5"
+            className="lg:col-span-7 rounded-2xl border border-white/[0.08] bg-black/30 backdrop-blur-md p-4 sm:p-7 flex flex-col gap-4 sm:gap-5"
           >
             <div>
               <h3 className="font-display text-xl font-bold text-white">Send a Quick Message</h3>
@@ -292,7 +292,7 @@ const Contact = () => {
                 type="submit"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 px-7 py-3 text-sm font-semibold text-neutral-950 shadow-lg shadow-cyan-500/20 hover:shadow-purple-500/30 transition-all"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 px-7 py-3 text-sm font-semibold text-neutral-950 shadow-lg shadow-cyan-500/20 hover:shadow-purple-500/30 transition-all"
               >
                 <FaPaperPlane className="text-xs" />
                 Send Message

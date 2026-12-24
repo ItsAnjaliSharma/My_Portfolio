@@ -42,8 +42,8 @@ function App() {
 
       <Navbar />
 
-      <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-8 lg:px-10">
-        <main className="space-y-24 lg:space-y-32 pt-28">
+      <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-8 lg:px-10">
+        <main className="space-y-16 sm:space-y-24 lg:space-y-32 pt-24 sm:pt-28">
           <div>
             <Hero />
             <div className="mt-8">

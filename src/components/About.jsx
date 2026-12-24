@@ -7,13 +7,13 @@ const ICONS = [FaLayerGroup, FaBrain, FaCloud];
 
 const About = () => {
   return (
-    <section id="about" className="scroll-mt-28">
+    <section id="about" className="scroll-mt-24 sm:scroll-mt-28 overflow-hidden">
       <motion.div
         whileInView={{ opacity: 1, y: 0 }}
         initial={{ opacity: 0, y: 24 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="text-center mb-14"
+        className="text-center mb-10 sm:mb-14"
       >
         <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-cyan-400">
           Get To Know Me
@@ -23,7 +23,7 @@ const About = () => {
         </h2>
       </motion.div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
         {/* Image Column */}
         <motion.div
           whileInView={{ opacity: 1, x: 0 }}

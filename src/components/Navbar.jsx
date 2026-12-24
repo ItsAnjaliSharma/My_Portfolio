@@ -40,7 +40,7 @@ const Navbar = () => {
   }, []);
 
   return (
-    <header className="fixed top-0 inset-x-0 z-50 px-4 pt-4">
+    <header className="fixed top-0 inset-x-0 z-50 px-3 sm:px-4 pt-3 sm:pt-4">
       <nav
         className={`mx-auto max-w-6xl rounded-2xl border backdrop-blur-xl transition-all duration-300 ${
           scrolled
@@ -48,7 +48,7 @@ const Navbar = () => {
             : "border-white/[0.08] bg-[#0a0a12]/65 shadow-lg shadow-black/20"
         }`}
       >
-        <div className="flex items-center justify-between px-5 py-3">
+        <div className="flex items-center justify-between px-3.5 sm:px-5 py-2.5 sm:py-3">
           {/* Brand */}
           <a href="#" className="flex items-center gap-3 group">
             <img
@@ -121,6 +121,7 @@ const Navbar = () => {
             <button
               type="button"
               aria-label="Toggle navigation menu"
+              aria-expanded={menuOpen}
               onClick={() => setMenuOpen((prev) => !prev)}
               className="md:hidden rounded-lg p-2 text-neutral-300 hover:bg-white/[0.08] transition-colors"
             >
@@ -139,13 +140,13 @@ const Navbar = () => {
               transition={{ duration: 0.25 }}
               className="md:hidden overflow-hidden border-t border-white/[0.06]"
             >
-              <div className="px-5 py-4 space-y-2">
+              <div className="px-4 py-3.5 space-y-1.5">
                 {NAV_LINKS.map((link) => (
                   <a
                     key={link.href}
                     href={link.href}
                     onClick={() => setMenuOpen(false)}
-                    className={`block rounded-lg px-3 py-2 text-sm transition-colors ${
+                    className={`block rounded-lg px-3 py-2.5 text-sm transition-colors ${
                       activeId === link.id
                         ? "bg-cyan-400/10 text-cyan-300 font-medium"
                         : "text-neutral-300 hover:text-white hover:bg-white/[0.06]"
